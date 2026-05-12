@@ -1,0 +1,6 @@
+# Tableau temp files
+~*.twbr
+*.tmp
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
